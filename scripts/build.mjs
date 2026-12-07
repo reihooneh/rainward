@@ -82,6 +82,13 @@ for (const file of readdirSync(at('src/pages')).filter((f) => f.endsWith('.html'
   <meta name="referrer" content="no-referrer">
   <title>${esc(meta.title)}</title>
   <meta name="description" content="${esc(meta.description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${esc(meta.title)}">
+  <meta property="og:description" content="${esc(meta.description)}">
+  <meta property="og:image" content="https://raw.githubusercontent.com/reihooneh/rainward/main/docs/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
